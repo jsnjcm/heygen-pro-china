@@ -1,14 +1,14 @@
 # 2026 国内 Heygen Pro 会员账号购买攻略：AI 数字人视频生成（1个月｜不成功退款）
 
-做跨境电商、口播短视频、多语言配音翻译，**Heygen Pro** 是绕不开的顶级 AI 数字人视频工具。国内直订需要海外信用卡且价格偏高，通过 **[mChen AI军火库（mchenhub.me）](https://mchenhub.me/)** 可直接入手 Heygen Pro 1 个月会员账号，**不成功退款**！
+做跨境电商、口播短视频、多语言配音翻译，**Heygen Pro** 是绕不开的顶级 AI 数字人视频工具。国内直订需要海外信用卡且价格偏高，通过 **[mChen AI军火库（mchenhub.me）](https://mchenhub.me?from=61353/)** 可直接入手 Heygen Pro 1 个月会员账号，**不成功退款**！
 
-> 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Heygen Pro](https://mchenhub.me/)**
+> 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Heygen Pro](https://mchenhub.me?from=61353/)**
 
 ## 一、Heygen 在售价格表
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成、多语言口型同步，**开通不成功退款** | [立即下单](https://mchenhub.me/) |
+| Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成、多语言口型同步，**开通不成功退款** | [立即下单](https://mchenhub.me?from=61353/) |
 ---
 
 ## 下单保障与防踩坑提示
@@ -18,7 +18,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/）](https://mchenhub.me/)
+👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me?from=61353/）](https://mchenhub.me?from=61353/)
 
 ### 🔍 搜索关键词
 > `Heygen Pro 国内购买` `Heygen 会员代充` `Heygen 成品账号` `AI 数字人视频` `Heygen 口型同步` `不成功退款` `mchenhub.me`
