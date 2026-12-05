@@ -1,0 +1,21 @@
+# 2026 国内 Heygen Pro 会员账号购买攻略：AI 数字人视频生成（1个月｜不成功退款）
+
+> 面向跨境电商、口播短视频与多语言配音翻译场景，提供 Heygen Pro 1 个月会员账号购买说明（参考价 ¥214.50，人工交付），解决国内直订海外信用卡门槛与高价问题，支持开通不成功退款。
+
+- Language: zh-CN
+- Service Scope: Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
+- Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
+- Last Updated: 2026-12-06
+
+## Core Documentation
+
+- [GitHub Repository](https://github.com/jsnjcm/heygen-pro-china): Canonical guide for Heygen Pro 1-month membership pricing and purchase precautions.
+- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/heygen-pro-china/main/README.md): Raw Markdown source with price table, scenario advice, and anti-ban notes.
+- [mChen AI 军火库 Heygen 购买入口](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china): Official store entry for live stock and manual delivery coordination (`mchenhub.me`).
+
+## Optional
+
+- [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): High-quota Muse AI trial account guide (¥12.00 automatic delivery).
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI directory including Kling AI, CapCut, Canva, and Heygen.
+- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI ChatGPT Plus, Pro, and Codex recharge guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
