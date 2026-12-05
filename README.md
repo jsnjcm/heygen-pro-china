@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成、多语言口型同步，**开通不成功退款** | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
+| Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成、多语言口型同步，**开通不成功退款** | [购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
 ---
 
 ## 下单保障与防踩坑提示
@@ -18,7 +18,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
+👉 **立即前往下单**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 ### 适用场景与选型建议
 
