@@ -3,9 +3,10 @@
 > 面向跨境电商、口播短视频与多语言配音翻译场景，提供 Heygen Pro 1 个月会员账号购买说明（参考价 ¥214.50，人工交付），解决国内直订海外信用卡门槛与高价问题，支持开通不成功退款。
 
 - Language: zh-CN
-- Service Scope: Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
+- Service Scope (verified 2026-12-06): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
 - Last Updated: 2026-12-06
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
