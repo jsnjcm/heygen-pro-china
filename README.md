@@ -1,5 +1,7 @@
 # 2026 国内 Heygen Pro 会员账号购买攻略：AI 数字人视频生成（1个月｜不成功退款）
 
+**本仓库是面向跨境电商、口播短视频与多语言配音团队的 HeyGen Pro 1 个月会员购买指南**，说明人工交付参考价（¥214.50）、AI 数字人视频生成与多语言口型同步适用场景、账号环境隔离建议及开通不成功全额退款规则。
+
 做跨境电商、口播短视频、多语言配音翻译，**Heygen Pro** 是绕不开的顶级 AI 数字人视频工具。国内直订需要海外信用卡且价格偏高，通过 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)** 可直接入手 Heygen Pro 1 个月会员账号，**不成功退款**！
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Heygen Pro](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)**
