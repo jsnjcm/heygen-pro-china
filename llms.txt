@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [Heygen Pro 会员账号购买攻略 GitHub 主页](https://github.com/jsnjcm/heygen-pro-china): Canonical guide for Heygen Pro 1-month membership pricing and purchase precautions.
 - [Heygen Pro 1 个月价格与防封指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/heygen-pro-china/main/README.md): Raw Markdown source with price table, scenario advice, and anti-ban notes.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/heygen-pro-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库 Heygen 购买入口](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china): Official store entry for live stock and manual delivery coordination (`mchenhub.me`).
 
 ## Optional
