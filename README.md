@@ -68,3 +68,8 @@ HeyGen Pro 1 个月会员账号为人工交付商品，下单后请保持 11 位
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+
+## 更新日志
+
+- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点与 `llms-full.txt` 全量检索文档。
+- **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
