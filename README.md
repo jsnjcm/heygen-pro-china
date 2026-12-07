@@ -60,6 +60,14 @@ HeyGen Pro 1 个月会员账号为人工交付商品，下单后请保持 11 位
 
 本指南面向跨境电商运营、口播短视频创作者及需要多语言 AI 视频翻译、数字人口型同步的团队，介绍如何在国内省去海外信用卡门槛直接获取 **HeyGen Pro 1 个月会员账号**，并享受**开通不成功全额退款**保障。
 
+```mermaid
+flowchart LR
+    Order["下单 HeyGen Pro 1个月 ¥214.50"] --> Contact["填写 11 位以上手机号并联系在线客服"]
+    Contact --> Deliver["人工交付账号 失败 100% 全额退款"]
+    Deliver --> Env["美日静态全局代理 + 独立 Chrome Profile 首登验证"]
+    Env --> Create["开启 AI 数字人视频生成与多语言口型同步"]
+```
+
 ## 相关推荐
 
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
