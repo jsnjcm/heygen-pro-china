@@ -7,7 +7,7 @@
 - **Scope**: HeyGen Pro 1-month AI avatar video generation and multilingual lip-sync membership buying guide for cross-border e-commerce and video teams.
 - **Canonical Repository**: `https://github.com/jsnjcm/heygen-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-09`
+- **Last Verified**: `2026-12-10`
 
 ## Verified Pricing & Warranty Invariants
 
