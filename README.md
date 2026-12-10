@@ -3,6 +3,7 @@
 跨境电商与口播团队国内直订 **HeyGen Pro** 常受海外信用卡门槛与 $49/月高价限制。通过 **HeyGen Pro 1 个月会员账号（¥214.50，人工交付）** 可直接解锁 AI 数字人视频生成与多语言口型同步，较官方直订省约 40%，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
