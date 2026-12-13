@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-10): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
@@ -25,3 +25,4 @@
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI directory including Kling AI, CapCut, Canva, and Heygen.
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI ChatGPT Plus, Pro, and Codex recharge guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/heygen-pro-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
