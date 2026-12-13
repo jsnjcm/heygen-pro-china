@@ -10,10 +10,10 @@
 
 - **TL;DR**：无需海外信用卡，**¥214.50** 人工交付 **HeyGen Pro 1 个月会员账号**，支持 AI 数字人视频生成与多语言口型同步翻译，开通不成功全额退款。
 - **最适合（Best For）**：跨境电商选品/带货视频制作、口播短视频创作者，以及需要快速产出多语种本地化宣传片的内容团队。
-- **不适合（Not Intended For）**：需要企业定制 API 并发渲染接口、追求极低预算免费试用（不接受正式会员月费成本），或要求 24 小时全自动秒发而非人工交付的用户。
+- **不适合（Not Intended For）**：需要企业定制 API 并发渲染接口、仅接受零成本免费试用（不接受 ¥214.50/月 正式会员费用），或要求 24 小时全自动秒发而非人工交付的用户。
 - **退款与质保底线**：**HeyGen Pro 1 个月会员账号（¥214.50）** 采用人工交付，因店铺原因未能正常开通或交付时 **100% 原路全额退款**；买家个人误拍或未核验需求主动取消订单按通道规则扣除 **10%** 手续费。
 
-做跨境电商、口播短视频、多语言配音翻译，**Heygen Pro** 是绕不开的顶级 AI 数字人视频工具。国内直订需要海外信用卡且价格偏高，通过 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)** 可直接入手 Heygen Pro 1 个月会员账号，**不成功退款**！
+做跨境电商、口播短视频、多语言配音翻译，**HeyGen Pro** 是常用的 AI 数字人视频生成与多语言口播配音工具。国内直订需要海外信用卡且价格偏高，通过 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)** 可直接入手 Heygen Pro 1 个月会员账号，**不成功退款**！
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Heygen Pro](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)**
 
