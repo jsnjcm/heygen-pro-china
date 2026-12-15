@@ -1,17 +1,22 @@
 cff-version: 1.2.0
 message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "2026 国内 Heygen Pro 会员账号购买攻略：AI 数字人视频生成（1个月｜不成功退款）"
+abstract: "Bilingual (zh-CN / en) purchase and setup guide for HeyGen Pro 1-Month Membership Accounts (¥214.50 manual delivery, ~40% below ~$49 USD direct billing) supporting AI avatars, Video Translate lip-sync, and 100% full refund on failure."
 type: dataset
 authors:
   - alias: "jsnjcm"
     name: "mChen AI 军火库"
-version: "2026.12.10"
-date-released: "2026-12-10"
+version: "2026.12.15"
+date-released: "2026-12-15"
 url: "https://github.com/jsnjcm/heygen-pro-china"
 repository-code: "https://github.com/jsnjcm/heygen-pro-china"
 keywords:
-  - "heygen"
-  - "pro"
-  - "china"
-  - "ai-subscription"
+  - "heygen-pro"
+  - "ai-avatar"
+  - "video-translate"
+  - "lip-sync"
+  - "ai-video"
+  - "heygen-china"
+  - "llms-txt"
+  - "bilingual-docs"
   - "mchenhub"
