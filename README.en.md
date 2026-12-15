@@ -25,7 +25,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| HeyGen Pro 1-Month Membership Account | **¥214.50** | Manual Delivery | AI avatar video generation & multilingual lip-sync; 100% refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
+| HeyGen Pro 1-Month Membership Account | **¥214.50** | Manual Delivery | AI avatar video generation & multilingual lip-sync; 100% refund on failure | [Order HeyGen Pro 1-Month Membership Account](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
 
 ### Official USD Benchmarks & Savings
 
