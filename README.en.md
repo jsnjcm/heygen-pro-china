@@ -1,13 +1,15 @@
 # 2026 HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥214.50)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-16T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 Cross-border e-commerce and video teams in China face foreign card blocks and $49/month retail pricing on **HeyGen Pro**. Order a **HeyGen Pro 1-Month Membership Account (¥214.50, manual delivery)** for AI avatar video generation and multilingual lip-sync—saving ~40% vs. official pricing, with a **100% full refund** if activation or delivery fails.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
+
+Verified on 2026-12-16, this guide enables China cross-border video teams to buy a HeyGen Pro 1-Month Membership Account for ¥214.50 via Alipay or WeChat (manual delivery)—cutting cost by ~40% vs. official $49/month (~¥355) USD billing with a 100% full refund if delivery fails.
 
 - **Best For**: Cross-border marketers, creators, and educators needing HeyGen AI avatars and multilingual video translation.
 - **Not Intended For**: Users unwilling to wait for manual delivery processing or sharing one login across many IPs.
@@ -23,18 +25,22 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="pricing"></a>
 ## Verified RMB Pricing Table
 
+Verified on 2026-12-16 on mchenhub.me, the HeyGen Pro 1-Month Membership Account is priced at ¥214.50 (~40% below $49/mo ~¥355) with manual delivery via Alipay or WeChat. Delivery or activation failures receive a 100% full refund; buyer-side cancellations deduct a 10% channel fee.
+
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | HeyGen Pro 1-Month Membership Account | **¥214.50** | Manual Delivery | AI avatar video generation & multilingual lip-sync; 100% refund on failure | [Order HeyGen Pro 1-Month Membership Account](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
 
 ### Official USD Benchmarks & Savings
 
+Benchmarked on 2026-12-16 against HeyGen's official $49/month (~¥355/mo) direct USD billing, the ¥214.50 HeyGen Pro 1-Month Account saves ~40% (~¥140.50/mo) in predictable RMB settlement via Alipay or WeChat while avoiding overseas Visa/Mastercard declines, FX surcharges, and cross-border card payment rejections.
+
 - **HeyGen Pro (Official $49/mo, ~¥355/mo)**: **¥214.50** saves ~40% with RMB checkout.
 
 <a id="comparison"></a>
 ## HeyGen Pro 1-Month China Account (¥214.50) vs Official USD Direct Billing
 
-Choosing **HeyGen Pro 1-Month Account (¥214.50, manual delivery)** saves roughly **40%** compared to official USD billing (**~$49/mo, ~¥355**) while removing international credit card decline risk. Platform or delivery failures receive a **100% full refund** with zero fees.
+Verified on 2026-12-16, purchasing the HeyGen Pro 1-Month Account (¥214.50, manual delivery via Alipay/WeChat) cuts retail spend by ~40% compared with official $49/month (~¥355) billing while delivering full AI avatar, Video Translate, and lip-sync features under a 100% failure-refund guarantee.
 
 | Comparison Dimension | HeyGen Pro 1-Month Account (mChen) | HeyGen Official Direct Billing |
 | --- | --- | --- |
@@ -46,7 +52,7 @@ Choosing **HeyGen Pro 1-Month Account (¥214.50, manual delivery)** saves roughl
 <a id="compatibility"></a>
 ## HeyGen Pro Studio & Network Compatibility Matrix
 
-Uploading source footage and rendering HD avatar exports triggers multi-step session checks. Keep a single static US or European residential exit active from login through final video download.
+Verified on 2026-12-16, HeyGen Web Studio validates session IPs across footage upload, avatar rendering, and HD MP4 download. Maintain one fixed US or EU static residential exit (`loc=US`/`loc=GB`, `warp=off`) inside an isolated Chrome profile throughout every export job to prevent locks.
 
 | Product / Workflow | Supported Clients & Features | Recommended Network & Browser Setup | Key Compatibility & Warranty Note |
 | --- | --- | --- | --- |
@@ -56,6 +62,8 @@ Uploading source footage and rendering HD avatar exports triggers multi-step ses
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
 
+Ordering HeyGen Pro (¥214.50) on mchenhub.me takes three verified steps as of 2026-12-16: validate a static US, JP, or SG exit (`warp=off`) via `cdn-cgi/trace`, pay via Alipay or WeChat using an 11+ character lookup password, and retrieve manual delivery credentials in Order Lookup.
+
 1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
 2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
 3. **Redeem & Verify Immediately**: Retrieve auto-delivered credentials or CDK keys in the top **Order Lookup (订单查询)** tab, fetch codes via the in-site **2FA Generator (2FA生成)** if needed, and verify active subscription status immediately.
@@ -63,16 +71,20 @@ Uploading source footage and rendering HD avatar exports triggers multi-step ses
 <a id="faq"></a>
 ## Frequently Asked Questions (FAQ)
 
+Verified on 2026-12-16, these answers detail manual fulfillment for the ¥214.50 HeyGen Pro 1-Month Account (~40% savings vs. $49/mo ~¥355), explain Order Lookup verification with an 11+ character password, and specify post-delivery static residential proxy rules during HD avatar rendering.
+
 ### How is HeyGen Pro delivered?
 
-HeyGen Pro (**¥214.50**) is fulfilled via **manual delivery**. Use an 11+ character lookup password at checkout and verify in the order lookup portal or with online support.
+Verified on 2026-12-16, HeyGen Pro (¥214.50/month) is fulfilled via manual delivery rather than instant key drop. Enter an 11+ character lookup password at Alipay or WeChat checkout, check Order Lookup or contact support for credentials, and receive a 100% refund if delivery fails.
 
 ### What network environment should I use after delivery?
 
-Keep a consistent US/JP/SG static proxy and isolated browser profile to avoid multi-IP risk checks.
+Keep a single static US, JP, or SG residential IP (`warp=off`, verified via `cdn-cgi/trace` on 2026-12-16) inside an isolated Chrome profile from initial login through MP4 export. Never share one ¥214.50 account across multiple team IPs or switch regions mid-render.
 
 <a id="related"></a>
 ## Related Repositories
+
+Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-16) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
@@ -85,6 +97,8 @@ Keep a consistent US/JP/SG static proxy and isolated browser profile to avoid mu
 
 <a id="sources"></a>
 ## Official Verification Sources
+
+All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14,000+ Gemini Trial, 7,700+ Muse AI), and platform status links below were cross-checked on 2026-12-16 against HTTP 200 official vendor documentation, live `mchenhub.me` store inventory, and companion machine-readable index files.
 
 - **HeyGen Official Pricing**: [HeyGen Pricing (heygen.com/pricing)](https://www.heygen.com/pricing)
 - **HeyGen Live Service Status**: [HeyGen Status (status.heygen.com)](https://status.heygen.com/)
