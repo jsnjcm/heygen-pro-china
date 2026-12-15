@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/heygen-pro-china
 - Service Scope (verified 2026-12-14): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Agent & Portal Loop: [English](./README.en.md) | [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [Gitingest 上下文](https://gitingest.com/jsnjcm/heygen-pro-china) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
@@ -167,7 +167,7 @@ flowchart LR
 
 - **HeyGen 官方定价参考**：[HeyGen 官方订阅定价页（heygen.com/pricing）](https://www.heygen.com/pricing)
 - **HeyGen 平台实时服务状态**：[HeyGen 系统状态页（status.heygen.com）](https://status.heygen.com/)
-- **实时库存、人工交付进度与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、人工交付进度与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）

@@ -1,8 +1,8 @@
 # 2026 HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥214.50)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 Cross-border e-commerce and video teams in China face foreign card blocks and $49/month retail pricing on **HeyGen Pro**. Order a **HeyGen Pro 1-Month Membership Account (¥214.50, manual delivery)** for AI avatar video generation and multilingual lip-sync—saving ~40% vs. official pricing, with a **100% full refund** if activation or delivery fails.
 
@@ -52,21 +52,21 @@ Keep a consistent US/JP/SG static proxy and isolated browser profile to avoid mu
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [muse-ai-china](https://github.com/jsnjcm/muse-ai-china)
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
-- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
+- [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **HeyGen 官方定价参考**：[HeyGen 官方订阅定价页（heygen.com/pricing）](https://www.heygen.com/pricing)
-- **HeyGen 平台实时服务状态**：[HeyGen 系统状态页（status.heygen.com）](https://status.heygen.com/)
-- **实时库存、人工交付进度与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **HeyGen Official Pricing**: [HeyGen Pricing (heygen.com/pricing)](https://www.heygen.com/pricing)
+- **HeyGen Live Service Status**: [HeyGen Status (status.heygen.com)](https://status.heygen.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
