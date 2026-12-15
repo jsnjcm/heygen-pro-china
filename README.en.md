@@ -1,7 +1,7 @@
 # 2026 HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥214.50)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 Cross-border e-commerce and video teams in China face foreign card blocks and $49/month retail pricing on **HeyGen Pro**. Order a **HeyGen Pro 1-Month Membership Account (¥214.50, manual delivery)** for AI avatar video generation and multilingual lip-sync—saving ~40% vs. official pricing, with a **100% full refund** if activation or delivery fails.
@@ -30,6 +30,28 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **HeyGen Pro (Official $49/mo, ~¥355/mo)**: **¥214.50** saves ~40% with RMB checkout.
+
+<a id="comparison"></a>
+## HeyGen Pro 1-Month China Account (¥214.50) vs Official USD Direct Billing
+
+Choosing **HeyGen Pro 1-Month Account (¥214.50, manual delivery)** saves roughly **40%** compared to official USD billing (**~$49/mo, ~¥355**) while removing international credit card decline risk. Platform or delivery failures receive a **100% full refund** with zero fees.
+
+| Comparison Dimension | HeyGen Pro 1-Month Account (mChen) | HeyGen Official Direct Billing |
+| --- | --- | --- |
+| **Reference Cost** | **¥214.50 / mo** (~40% lower) | ~$49/mo (~¥355/mo) + FX spread |
+| **Payment & Fulfillment** | Alipay / WeChat; manual account delivery | Foreign Visa/Mastercard required |
+| **Core Capabilities** | AI avatar video generation, Video Translate & lip-sync | Same HeyGen Pro studio workflow |
+| **Refund Boundary** | 100% full refund on delivery/activation failure | Subject to overseas card dispute rules |
+
+<a id="compatibility"></a>
+## HeyGen Pro Studio & Network Compatibility Matrix
+
+Uploading source footage and rendering HD avatar exports triggers multi-step session checks. Keep a single static US or European residential exit active from login through final video download.
+
+| Product / Workflow | Supported Clients & Features | Recommended Network & Browser Setup | Key Compatibility & Warranty Note |
+| --- | --- | --- | --- |
+| **HeyGen Pro 1-Month Account (¥214.50)** | HeyGen Web Studio (AI avatars, Video Translate lip-sync, multilingual dubbing) | Clean US/EU static residential IP (Global) + isolated Chrome profile | Manual delivery; 100% full refund if delivery or activation fails |
+| **Media Upload & HD Export** | Windows / macOS desktop browsers for footage upload & MP4 export | Keep the exact same overseas residential exit throughout rendering & download | Prevents mid-render IP shifts that trigger security re-verification |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
