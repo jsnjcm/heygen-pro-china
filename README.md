@@ -35,6 +35,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | --- | --- | --- | --- | --- |
 | Heygen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成、多语言口型同步，**开通不成功退款** | [购买 Heygen Pro 1个月会员账号](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [HeyGen 官方定价页（heygen.com/pricing）](https://www.heygen.com/pricing) 于 **2026-12-16** 核验的美元订阅基准（1 USD ≈ 7.25 RMB），**¥214.50** Pro 账号较官方 $49/月直付节省约 **40%**：
@@ -66,6 +67,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **联系凭证不少于 11 位**：人工交付期间需核对订单状态，建议注册登录商城账号后再购买，游客下单请填写 **11 位以上本人手机号**以便客服联系与防扫单。
 - **跨境视频团队防风控规范**：HeyGen 对同账号多地域团队协作登录较敏感，建议为剪辑工作机绑定单一固定美/日静态代理并启用独立 Chrome Profile。
 
+<a id="howto-steps"></a>
 ### HeyGen Pro 人工交付下单与首登核验步骤
 
 选购 **HeyGen Pro 1 个月会员账号（¥214.50）** 遵循「固定美/欧静态代理并隔离 Chrome Profile → 填写 11 位以上手机号下单 → 通过订单查询/在线客服收号并核验数字人与导出额度」三步流程。
@@ -98,10 +100,12 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：HeyGen Pro 1 个月会员账号（¥214.50，人工交付）支持 AI 数字人视频生成与多语言口型同步；登录提示地区受限或支付被拒可通过美/欧静态全局代理与独立浏览器环境规避。因平台或交付渠道原因未成功开通支持 100% 原路全额退款。
 
+<a id="faq-region-payment-blocked"></a>
 ### HeyGen 登录提示地区受限或支付被拒怎么处理？
 
 HeyGen 官方对国内 IP 访问与国内银行卡支付均有拦截，直接注册升级常出现支付失败。通过 [mChen AI 军火库](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) 选购 **HeyGen Pro 1 个月会员账号（¥214.50，人工交付）**，并在干净稳定的美/日静态全局代理下登录使用，开通不成功 100% 全额退款。
 
+<a id="faq-manual-delivery-sla"></a>
 ### HeyGen Pro 人工交付需要等待多久？如何查询订单？
 
 HeyGen Pro 1 个月会员账号为人工交付商品，下单后请保持 11 位以上联系方式畅通并前往网站顶部「订单查询」或联系在线客服核对交付进度；拿到账号后请使用独立浏览器配置文件第一时间登录验证数字人与多语言配音权限。
@@ -124,6 +128,7 @@ flowchart LR
     Env --> Create["开启 AI 数字人视频生成与多语言口型同步"]
 ```
 
+<a id="vs-official-billing"></a>
 ### HeyGen Pro 1 个月账号（¥214.50）vs 官方 $49/月直订怎么选？
 
 国内跨境电商与口播创作者无海外信用卡时，选 **HeyGen Pro 1 个月会员账号（¥214.50，人工交付）** 可较官方 Pro **$49/月（约 ¥355/月）** 节省约 **40%** 并享开通失败全额退款；拥有外币卡且需要企业 API 并发渲染接口时，再考虑官方渠道直订。

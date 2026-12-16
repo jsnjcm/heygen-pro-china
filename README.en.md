@@ -31,6 +31,7 @@ Verified on 2026-12-16 on mchenhub.me, the HeyGen Pro 1-Month Membership Account
 | --- | --- | --- | --- | --- |
 | HeyGen Pro 1-Month Membership Account | **¥214.50** | Manual Delivery | AI avatar video generation & multilingual lip-sync; 100% refund on failure | [Order HeyGen Pro 1-Month Membership Account](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against HeyGen's official $49/month (~¥355/mo) direct USD billing, the ¥214.50 HeyGen Pro 1-Month Account saves ~40% (~¥140.50/mo) in predictable RMB settlement via Alipay or WeChat while avoiding overseas Visa/Mastercard declines, FX surcharges, and cross-border card payment rejections.
@@ -73,10 +74,12 @@ Ordering HeyGen Pro (¥214.50) on mchenhub.me takes three verified steps as of 2
 
 Verified on 2026-12-16, these answers detail manual fulfillment for the ¥214.50 HeyGen Pro 1-Month Account (~40% savings vs. $49/mo ~¥355), explain Order Lookup verification with an 11+ character password, and specify post-delivery static residential proxy rules during HD avatar rendering.
 
+<a id="faq-manual-delivery"></a>
 ### How is HeyGen Pro delivered?
 
 Verified on 2026-12-16, HeyGen Pro (¥214.50/month) is fulfilled via manual delivery rather than instant key drop. Enter an 11+ character lookup password at Alipay or WeChat checkout, check Order Lookup or contact support for credentials, and receive a 100% refund if delivery fails.
 
+<a id="faq-network-environment"></a>
 ### What network environment should I use after delivery?
 
 Keep a single static US, JP, or SG residential IP (`warp=off`, verified via `cdn-cgi/trace` on 2026-12-16) inside an isolated Chrome profile from initial login through MP4 export. Never share one ¥214.50 account across multiple team IPs or switch regions mid-render.
