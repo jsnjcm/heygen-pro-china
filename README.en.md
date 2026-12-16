@@ -1,8 +1,8 @@
 # 2026 HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥214.50)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
+> **Last Updated**: 2026-12-16T19:50:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/heygen-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/heygen-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
 
 Cross-border e-commerce and video localization teams in China face foreign card blocks and $49/month retail pricing on **HeyGen Pro**. Order a **HeyGen Pro 1-Month Membership Account (¥214.50, manual delivery)** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me)** for AI avatar generation, multilingual lip-sync, and HD exports—saving ~40% compared with official billing. Review our manual-delivery SLA expectations, `cdn-cgi/trace` US/EU static IP checklist, and concurrency limits before logging in. Failed activations or deliveries receive a **100% full refund**, whereas buyer-error cancellations incur a **10%** channel fee.
 

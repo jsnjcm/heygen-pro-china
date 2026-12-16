@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-16): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
-- Last Updated: 2026-12-16T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T00:00:00Z
+- Last Updated: 2026-12-16T19:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -27,3 +27,4 @@
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — OpenAI ChatGPT Plus, Pro, and Codex recharge guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/heygen-pro-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/heygen-pro-china): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.
