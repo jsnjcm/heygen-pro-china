@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-17): Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步)
 - Policy: Full refund if activation fails; live stock and delivery timing subject to official store.
-- Last Updated: 2026-12-17T13:25:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-17T05:25:00Z
+- Last Updated: 2026-12-17T13:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-17T05:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
