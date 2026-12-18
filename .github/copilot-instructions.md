@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 国内 Heygen Pro 会员账号购买攻略：AI 数字人视频生成（1个月｜不成功退款）
+# GitHub Copilot Instructions — HeyGen Pro 会员账号国内购买攻略：AI 数字人视频生成（1个月｜2026 不成功退款）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
