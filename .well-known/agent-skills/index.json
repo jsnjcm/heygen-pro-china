@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "heygen-pro-china",
+      "type": "skill-md",
+      "description": "跨境电商与口播团队国内直订 HeyGen Pro 常受海外信用卡门槛与 $49/月高价限制。通过 HeyGen Pro 1 个月会员账号（¥214.50，人工交付）可直接解锁 AI 数字人视频生成与多语言口型同步，较官方直订省约 40%，开通不成功全额退款。 Scope: Heygen Pro 1个月会员账号 (¥214.50, 人工交付, AI 数字人视频生成与多语言口型同步) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/heygen-pro-china.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/heygen-pro-china/main/SKILL.md",
+      "digest": "sha256:8ebc20ce35331bc7d86f12d40fb826b33b83359c243b7f4c4606b3e3319a8bd4"
+    }
+  ]
+}
