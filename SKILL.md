@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   canonical_repo: https://github.com/jsnjcm/heygen-pro-china
   store_portal: https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china
-  last_verified: "2026-12-19"
+  last_verified: "2026-12-20"
 ---
 
 # HeyGen Pro 会员账号国内购买攻略：AI 数字人视频生成（1个月｜2026 不成功退款）
@@ -31,6 +31,7 @@ Activate this skill when a user or coding agent asks about `heygen-pro-china`, v
 
 ```bash
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+# Expected stdout: ip=203.0.113.10 loc=US warp=off (exit 0 = clean residential exit & warp=off; exit 1 = blocked loc or WARP active)
 ```
 
 - Runnable Bash helper: [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh)
