@@ -49,3 +49,7 @@
 - **2026-12-08（SEO/GEO 增量）**：新增根目录 `AGENTS.md`（并同步登记至 `llms.txt`）明确价格与质保不变量，并在 FAQ 章节补充 40–50 字声明式核心定义摘要块以兼顾 AI Overviews 与 Perplexity 引用检索。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
+
+## 2026-12-21
+
+- **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/heygen-pro-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
