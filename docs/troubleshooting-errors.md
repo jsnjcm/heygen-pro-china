@@ -1,12 +1,12 @@
 # HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥201.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`heygen-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month AI avatar video generation and multilingual lip-sync membership buying guide for cross-border e-commerce and video teams. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Use a clean US/EU static IP and dedicated Chrome Profile; verify proxy exit before login via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，HeyGen Pro 1 个月会员账号（¥201.00，人工交付）支持 AI 数字人视频生成与多语言口型同步；登录提示地区受限或支付被拒可通过美/欧静态全局代理与独立浏览器环境规避。因平台或交付渠道原因未成功开通支持 100% 原路全额退款。
 
@@ -60,7 +60,7 @@ HeyGen Pro 1 个月会员账号为人工交付商品，下单后请保持 11 位
 - **跨境视频团队防风控规范**：HeyGen 对同账号多地域团队协作登录较敏感，建议为剪辑工作机绑定单一固定美/日静态代理并启用独立 Chrome Profile。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these answers detail manual fulfillment for the ¥201.00 HeyGen Pro 1-Month Account (~43% savings vs. $49/mo ~¥355), explain Order Lookup verification with an 11+ character password, and specify post-delivery static residential proxy rules during HD avatar rendering.
 
