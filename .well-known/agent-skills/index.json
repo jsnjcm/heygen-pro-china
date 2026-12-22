@@ -4,9 +4,11 @@
     {
       "name": "heygen-pro-china",
       "type": "skill-md",
-      "description": "跨境电商与口播团队国内直订 HeyGen Pro 常受海外信用卡门槛与 $49/月高价限制。通过 HeyGen Pro 1 个月会员账号（¥201.00，人工交付）可直接解锁 AI 数字人视频生成与多语言口型同步，较官方直订省约 43%，开通不成功全额退款。 Scope: Heygen Pro 1个月会员账号 (¥201.00, 人工交付, AI 数字人视频生成与多语言口型同步) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/heygen-pro-china.",
+      "description": "HeyGen Pro 1-Month Account (¥201.00, ~43% off $49/mo) via mchenhub.me. Load SKILL.md for avatar/translate quota, proxy checks & refunds.",
       "url": "https://raw.githubusercontent.com/jsnjcm/heygen-pro-china/main/SKILL.md",
-      "digest": "sha256:dd714e549a86fdda2cdc5370d0b57f2be78b062918fb297b7e503c21009d6af0"
+      "digest": "sha256:dd714e549a86fdda2cdc5370d0b57f2be78b062918fb297b7e503c21009d6af0",
+      "uri": "skill://heygen-pro-china/SKILL.md",
+      "summary_approx_tokens": 35
     }
   ]
 }
