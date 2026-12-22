@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/heygen-pro-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for HeyGen Pro 1-Month Membership Accounts (¥201.00 manual delivery, ~43% below ~$49 USD direct billing) supporting AI avatars, Video Translate lip-sync, and 100% full refund on failure.",
   "url": "https://gitmcp.io/jsnjcm/heygen-pro-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 5346,
-        "approx_tokens": 1337
+        "bytes": 5914,
+        "approx_tokens": 1479
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 7750,
-        "approx_tokens": 1938
+        "bytes": 8766,
+        "approx_tokens": 2192
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 29260,
-        "approx_tokens": 7315
+        "bytes": 29614,
+        "approx_tokens": 7404
       },
       {
         "path": "llms-full.txt",
