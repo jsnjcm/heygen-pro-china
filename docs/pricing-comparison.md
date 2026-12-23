@@ -1,7 +1,7 @@
 # HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥201.00) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`heygen-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month AI avatar video generation and multilingual lip-sync membership buying guide for cross-border e-commerce and video teams. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china).
 
