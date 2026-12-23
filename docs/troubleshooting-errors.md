@@ -1,7 +1,7 @@
 # HeyGen Pro China Purchase Guide: AI Avatar Video (1 Month | ¥201.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`heygen-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month AI avatar video generation and multilingual lip-sync membership buying guide for cross-border e-commerce and video teams. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -62,7 +63,9 @@ HeyGen Pro 1 个月会员账号为人工交付商品，下单后请保持 11 位
 
 - **HeyGen 人工交付失败全额退**：**HeyGen Pro 1 个月会员账号（¥201.00）** 为人工交付，如因店铺原因无法正常开通或交付，**100% 原路全额退回**；买家个人误拍或未核验需求主动取消订单，按通道规定扣除 **10%** 手续费。
 - **人工交付进度跟进**：下单后请留意站内「订单查询」与在线客服消息，拿到账号后及时测试数字人生成、视频导出与多语言口型同步额度。
-- **联系凭证不少于 11 位**：人工交付期间需核对订单状态，建议注册登录商城账号后再购买，游客下单请填写 **11 位以上本人手机号**以便客服联系与防扫单。
+
+> [!TIP]
+> **联系凭证不少于 11 位**：人工交付期间需核对订单状态，建议注册登录商城账号后再购买，游客下单请填写 **11 位以上本人手机号**以便客服联系与防扫单。
 - **跨境视频团队防风控规范**：HeyGen 对同账号多地域团队协作登录较敏感，建议为剪辑工作机绑定单一固定美/日静态代理并启用独立 Chrome Profile。
 
 <a id="en-faq"></a>
